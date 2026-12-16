@@ -3,7 +3,7 @@
 Một quy trình chấm điểm tín dụng bán lẻ đầu-cuối (end-to-end) tuân thủ phương pháp Siddiqi (*Intelligent Credit Scoring*), so sánh **Thẻ điểm Kết hợp (Combined Scorecard) (`M3_Bal`, `16` biến)** với **Thẻ điểm Mô-đun Tách biệt 3 Nguồn (Separated 3-Source Modular Scorecard) (`15` biến)** trên **95,225 khách hàng đủ điều kiện theo chính sách (policy-eligible)**.
 
 ## Liên kết nhanh
-- **[Tóm tắt Dự án dành cho Lãnh đạo & Hướng dẫn Đọc (Executive Project Summary & Reader's Guide)](PROJECT_SUMMARY.md)** — Trình bày đầy đủ phương pháp luận (`NB 1–7`), các phát hiện, hạng rủi ro (risk grades) và chiến lược triển khai.
+- **[Tóm tắt Dự án  & Hướng dẫn Đọc (Executive Project Summary & Reader's Guide)](PROJECT_SUMMARY.md)** — Trình bày đầy đủ phương pháp luận (`NB 1–7`), các phát hiện, hạng rủi ro (risk grades) và chiến lược triển khai.
 - **[Tóm tắt Thẩm định Mô hình Độc lập 2025 (2025 Independent Model Validation Summary)](VALIDATION_SUMMARY_2025.md)** — Bộ tài liệu giám sát sau triển khai của tuyến phòng thủ thứ 2 (2nd-line) trên `30,000` khoản giải ngân năm 2025 chưa từng được sử dụng (unseen) (`8 Green, 3 Amber, 0 Red` — Phê duyệt có điều kiện (Conditionally Approved)).
 - **[Từ điển Dữ liệu (Data Dictionary)](DATA_DICTIONARY_SIMPLE.md)** — Định nghĩa các cột cho `customer_info.csv`, `cic_bureau.csv` và `transaction_history.csv`.
 - **[Công cụ Chấm điểm Vận hành dạng Dòng lệnh (Production Scoring CLI)](scripts/predict.py)** — Công cụ suy luận (inference engine) độc lập, chuyển từ dữ liệu thô sang điểm số (chênh lệch `0` điểm so với môi trường phát triển).
