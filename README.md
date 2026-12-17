@@ -7,7 +7,7 @@ Một quy trình chấm điểm tín dụng bán lẻ đầu-cuối (end-to-end)
 - **[Tóm tắt Thẩm định Mô hình Độc lập 2025 (2025 Independent Model Validation Summary)](VALIDATION_SUMMARY_2025.md)** — Bộ tài liệu giám sát sau triển khai của tuyến phòng thủ thứ 2 (2nd-line) trên `30,000` khoản giải ngân năm 2025 chưa từng được sử dụng (unseen) (`8 Green, 3 Amber, 0 Red` — Phê duyệt có điều kiện (Conditionally Approved)).
 - **[Từ điển Dữ liệu (Data Dictionary)](DATA_DICTIONARY_SIMPLE.md)** — Định nghĩa các cột cho `customer_info.csv`, `cic_bureau.csv` và `transaction_history.csv`.
 - **[Công cụ Chấm điểm Vận hành dạng Dòng lệnh (Production Scoring CLI)](scripts/predict.py)** — Công cụ suy luận (inference engine) độc lập, chuyển từ dữ liệu thô sang điểm số (chênh lệch `0` điểm so với môi trường phát triển).
-- **[Thẻ điểm Excel Tương tác (Interactive Excel Scorecard)](data/scorecard/Credit_Scorecard_Interactive.xlsx)** — Công cụ tính điểm dựa trên danh sách thả xuống (dropdown), hỗ trợ chấm điểm theo `Combined M3_Bal` và `Separated Modular` (`Full`, `Thin-File / No CIC`, `New-to-Bank / No Txn`).
+
 
 ## Cấu trúc Dự án
 - `scripts/` — Các notebook tuần tự (`1` Làm sạch dữ liệu & Phân tích khám phá (EDA) → `2` Kỹ thuật tạo biến (Feature Engineering) → `3` Phân nhóm Trọng số bằng chứng Tối ưu (Optimal Weight of Evidence - WoE Binning) → `4.1` Mô hình Tách biệt (Separated Model) & `4.2` Mô hình Kết hợp (Combined Model) → `5` Chuyển đổi sang Thẻ điểm (Scorecard Conversion) → `6` Suy luận & Chấm điểm (Inference & Scoring) → `7` Thẩm định Độc lập (Independent Validation)) cùng với `predict.py`.
