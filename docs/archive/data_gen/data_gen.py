@@ -36,7 +36,7 @@ N_CIC_ONLY = 1_200         # Rejected / withdrawn applicants: CIC only
 N_TXN_ONLY = 900           # Deposit-only / legacy retail: Txn only
 N_CIC_TXN_ONLY = 400       # ETL sync gap / closed credit: CIC + Txn only
 
-OUTPUT_DIR = Path(__file__).resolve().parent / "data"
+OUTPUT_DIR = Path(__file__).resolve().parents[3] / "data"
 
 
 def sigmoid(x: np.ndarray) -> np.ndarray:
