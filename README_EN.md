@@ -15,3 +15,17 @@ An end-to-end Siddiqi-compliant (*Intelligent Credit Scoring*) retail credit sco
 - `data/scorecard/` — Exported integer points CSVs, `scorecard_runtime_config.json`, and `Credit_Scorecard_Interactive.xlsx`.
 - `data/future_2025/` — Unseen 2025 validation batch (`30,000` customers), `scored_2025.csv`, `scored_2025_bins.csv`, and realized `outcomes_2025.csv`.
 - `docs/images/` — Exported development and 2025 validation monitoring charts.
+
+## Data Source & Reproduction
+Raw and intermediate CSV files are omitted from GitHub due to file-size limits, but all portfolio datasets are **100% reproducible** using the deterministic scripts archived under `docs/archive/data_gen/`:
+
+```powershell
+# Recreates the 2024 development & OOT dataset (SEED = 42) inside data/
+python docs/archive/data_gen/data_gen.py
+
+# Recreates the 2025 post-deployment validation dataset (SEED = 2025) inside data/future_2025/
+python docs/archive/data_gen/generate_2025_data.py
+```
+
+Running Notebooks `1` through `6` sequentially then regenerates `data/cleaned/`, `data/features/`, `data/woe/`, `data/scorecard/`, and `data/future_2025/scored_2025*.csv`.
+
