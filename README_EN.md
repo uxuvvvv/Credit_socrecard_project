@@ -7,7 +7,7 @@ An end-to-end Siddiqi-compliant (*Intelligent Credit Scoring*) retail credit sco
 - **[2025 Independent Model Validation Summary](VALIDATION_SUMMARY_2025.md)** — 2nd-line post-deployment monitoring pack on `30,000` unseen 2025 originations (`8 Green, 3 Amber, 0 Red` — Conditionally Approved).
 - **[Data Dictionary](DATA_DICTIONARY_SIMPLE.md)** — Column definitions for `customer_info.csv`, `cic_bureau.csv`, and `transaction_history.csv`.
 - **[Production Scoring CLI](scripts/predict.py)** — Decoupled raw-to-score inference engine (`0` point drift vs. development).
-- **[Interactive Excel Scorecard](data/scorecard/Credit_Scorecard_Interactive.xlsx)** — Dropdown-driven calculator supporting `Combined M3_Bal` and `Separated Modular` (`Full`, `Thin-File / No CIC`, `New-to-Bank / No Txn`) scoring.
+
 
 ## Project Structure
 - `scripts/` — Sequential notebooks (`1` Cleaning & EDA → `2` Feature Engineering → `3` Optimal WoE Binning → `4.1` Separated Model & `4.2` Combined Model → `5` Scorecard Conversion → `6` Inference & Scoring → `7` Independent Validation) plus `predict.py`.
