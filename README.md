@@ -15,3 +15,16 @@ Một quy trình chấm điểm tín dụng bán lẻ đầu-cuối (end-to-end)
 - `data/scorecard/` — Các file CSV điểm số nguyên đã xuất, `scorecard_runtime_config.json` và `Credit_Scorecard_Interactive.xlsx`.
 - `data/future_2025/` — Lô dữ liệu thẩm định năm 2025 chưa từng sử dụng (`30,000` khách hàng), `scored_2025.csv`, `scored_2025_bins.csv` và kết quả thực tế `outcomes_2025.csv`.
 - `docs/images/` — Các biểu đồ đã xuất cho giai đoạn phát triển và giám sát thẩm định năm 2025.
+
+## Nguồn Dữ liệu & Cách Tái tạo (Data Source & Reproduction)
+Các tệp CSV dữ liệu thô và trung gian được lược bỏ khỏi GitHub do giới hạn dung lượng tệp, nhưng toàn bộ bộ dữ liệu đều có thể **tái tạo chính xác 100%** (reproducible) bằng các script cố định hạt giống ngẫu nhiên (deterministic seed) lưu trữ tại `docs/archive/data_gen/`:
+
+```powershell
+# Tái tạo bộ dữ liệu phát triển & OOT năm 2024 (SEED = 42) vào thư mục data/
+python docs/archive/data_gen/data_gen.py
+
+# Tái tạo bộ dữ liệu thẩm định sau triển khai năm 2025 (SEED = 2025) vào thư mục data/future_2025/
+python docs/archive/data_gen/generate_2025_data.py
+```
+
+Sau đó, chạy tuần tự các Notebook từ `1` đến `6` sẽ tạo lại toàn bộ `data/cleaned/`, `data/features/`, `data/woe/`, `data/scorecard/` và `data/future_2025/scored_2025*.csv`.
