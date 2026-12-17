@@ -48,7 +48,7 @@ H2_STRESS_SHIFT = 0.16
 H1_TARGET_DRIFT = 0.10
 H2_TARGET_DRIFT = 0.24
 
-OUTPUT_DIR = Path(__file__).resolve().parent.parent / "data" / "future_2025"
+UTPUT_DIR = Path(__file__).resolve().parents[3] / "data" / "future_2025"
 
 
 def sigmoid(x: np.ndarray) -> np.ndarray:
